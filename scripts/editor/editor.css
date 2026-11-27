@@ -1,0 +1,96 @@
+/* Estilos de la barra de edicion. Solo existen en "npm run editor". */
+
+.editor [data-campo] {
+  outline: 1px dashed transparent;
+  outline-offset: 3px;
+  border-radius: 1px;
+  cursor: text;
+  min-width: 2em;
+}
+.editor [data-campo]:hover { outline-color: var(--linea); }
+.editor [data-campo]:focus { outline: 1px solid var(--acento); }
+.editor span[data-campo] { display: inline-block; }
+
+/* Campos vacios: se ve en gris que se puede escribir ahi */
+.editor [data-campo]:empty::before {
+  content: attr(data-placeholder);
+  color: var(--tinta-suave);
+  opacity: 0.6;
+  font-style: italic;
+  white-space: pre-line;
+}
+.editor figcaption[data-campo]:empty::before { content: "Caption"; }
+.editor .proyecto-texto[data-campo] { min-height: 3em; }
+
+/* Controles sobre cada pieza */
+.editor .proyecto-media > figure { position: relative; }
+.ed-controles {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 5;
+  display: flex;
+  gap: 2px;
+  font-family: system-ui, sans-serif;
+  font-size: 12px;
+}
+.ed-controles button,
+.ed-asa {
+  font: inherit;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.62);
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.ed-controles button:hover { background: rgba(0, 0, 0, 0.85); }
+.ed-controles button.activo { background: var(--acento); }
+.ed-controles .ed-quitar { margin-left: 6px; }
+.ed-asa { cursor: grab; touch-action: none; user-select: none; }
+.ed-arrastrando, .ed-arrastrando * { cursor: grabbing !important; user-select: none; }
+.ed-arrastrando iframe { pointer-events: none; }
+.ed-movido { opacity: 0.45; }
+
+/* Asa de cada entrada en /ai/ */
+.editor .ia-fila { position: relative; }
+.ed-asa-fila { position: absolute; left: -34px; top: 1.4em; }
+
+/* Barra fija abajo a la derecha */
+.ed-barra {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 8px 8px 14px;
+  background: #111;
+  color: #ddd;
+  border-radius: 6px;
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+.ed-barra.ed-pendiente .ed-estado { color: #ffd479; }
+.ed-barra.ed-error .ed-estado { color: #ff8a8a; }
+.ed-guardar {
+  font: inherit;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--acento);
+  color: #fff;
+  cursor: pointer;
+}
+.ed-guardar:disabled { background: #444; color: #888; cursor: default; }
+
+@media (max-width: 760px) {
+  .ed-asa-fila { position: static; margin-bottom: 0.5em; }
+}

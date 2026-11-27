@@ -65,6 +65,22 @@ module.exports = function (eleventyConfig) {
     api.getFilteredByTag("proyecto").filter((p) => esDeTipo(p, "personal")).sort(ordenar)
   );
 
+  // --- Apartado de IA (oculto) -------------------------------------------
+  // Entradas propias en src/ia/, cada una con su pagina en /ai/<entrada>/.
+  // Pueden apuntar a una ficha de src/work/ con "proyecto: <slug>", pero
+  // son paginas aparte con su propio contenido (making of, pruebas...).
+  // No salen en el indice ni en ninguna rejilla publica: solo en la
+  // pagina oculta src/ia.njk. Orden: "orden" mas alto primero, luego el ano.
+  eleventyConfig.addCollection("entradasIa", (api) =>
+    api.getFilteredByTag("ia").sort(ordenar)
+  );
+
+  // "areasIa": las areas distintas de una entrada (imagen, video...), sin
+  // repetir. Sirve para el filtro de la pagina de IA.
+  eleventyConfig.addFilter("areasIa", (ia) =>
+    [...new Set((ia || []).map((u) => u.area).filter(Boolean))]
+  );
+
   // --- Exposiciones conjuntas ---------------------------------------------
   // Una exposicion vive en src/exposiciones/ y tiene su propia pagina bajo
   // /work/. Los proyectos que participaron en ella llevan el campo

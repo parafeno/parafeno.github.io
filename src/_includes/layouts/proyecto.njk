@@ -1,16 +1,24 @@
 ---
 layout: layouts/base.njk
 ---
-{% from "partials/media.njk" import pieza %}
+{% from "partials/media.njk" import pieza with context %}
 
 <article class="proyecto">
 
-  <h1 class="proyecto-titulo">{% if numero %}<span class="numero">{{ numero }}</span> {% endif %}{{ titulo }}</h1>
+  <h1 class="proyecto-titulo">{% if numero %}<span class="numero">{{ numero }}</span> {% endif %}<span{% if editor %} data-campo="titulo"{% endif %}>{{ titulo }}</span></h1>
 
+  {# En modo editor (npm run editor) se ven todos los campos, aunque esten
+     vacios, para poder escribir en ellos. #}
   <div class="proyecto-datos">
-    {% if cliente and (cliente | lower) != (titulo | lower) %}<p>{{ cliente }}</p>{% endif %}
-    {% for d in datos %}<p>{{ d | safe }}</p>{% endfor %}
-    {% if anio %}<p>{{ anio }}</p>{% endif %}
+    {% if editor %}
+      <p data-campo="cliente" data-placeholder="Client">{{ cliente }}</p>
+      {% for d in datos %}<p data-campo="datos" data-placeholder="Line">{{ d | safe }}</p>{% else %}<p data-campo="datos" data-placeholder="Line"></p>{% endfor %}
+      <p data-campo="anio" data-placeholder="Year">{{ anio }}</p>
+    {% else %}
+      {% if cliente and (cliente | lower) != (titulo | lower) %}<p>{{ cliente }}</p>{% endif %}
+      {% for d in datos %}<p>{{ d | safe }}</p>{% endfor %}
+      {% if anio %}<p>{{ anio }}</p>{% endif %}
+    {% endif %}
   </div>
 
   {% if media and media.length %}
@@ -21,16 +29,14 @@ layout: layouts/base.njk
     </div>
   {% endif %}
 
-  {% if content %}
-    <div class="proyecto-texto prosa">
-      {{ content | safe }}
-    </div>
+  {% if content or editor %}
+    <div class="proyecto-texto prosa"{% if editor %} data-campo="cuerpo" data-placeholder="Text"{% endif %}>{{ content | trim | safe }}</div>
   {% endif %}
 
-  {% if creditos and creditos.length %}
+  {% if (creditos and creditos.length) or editor %}
     <div class="proyecto-creditos">
       <p>Credits:</p>
-      {% for c in creditos %}<p>{{ c | safe }}</p>{% endfor %}
+      {% for c in creditos %}<p{% if editor %} data-campo="creditos"{% endif %}>{{ c | safe }}</p>{% else %}{% if editor %}<p data-campo="creditos" data-placeholder="Role:&#10;Name"></p>{% endif %}{% endfor %}
     </div>
   {% endif %}
 

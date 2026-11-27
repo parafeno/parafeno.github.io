@@ -11,18 +11,20 @@
   "/media/6orka/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1934
     ],
-    "ancho": 1200,
-    "alto": 1199
+    "ancho": 1934,
+    "alto": 1932
   },
   "/media/algo/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1773
     ],
-    "ancho": 1200,
-    "alto": 1200
+    "ancho": 1773,
+    "alto": 1773
   },
   "/media/algo/02": {
     "anchos": [
@@ -35,10 +37,11 @@
   },
   "/media/algo/miniatura": {
     "anchos": [
-      600
+      600,
+      1054
     ],
-    "ancho": 600,
-    "alto": 450
+    "ancho": 1054,
+    "alto": 790
   },
   "/media/amazon/miniatura": {
     "anchos": [
@@ -52,17 +55,19 @@
   "/media/belen-aguilera/miniatura": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/byredo/miniatura": {
     "anchos": [
-      600
+      600,
+      768
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 768,
+    "alto": 960
   },
   "/media/carolina-herrera-mtv/01": {
     "anchos": [
@@ -76,129 +81,145 @@
   "/media/charlie-smits/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/04": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/05": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/06": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/07": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/08": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/09": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/10": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/11": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/charlie-smits/12": {
     "anchos": [
       600,
-      1200
+      1200,
+      1711
     ],
-    "ancho": 1200,
-    "alto": 800
+    "ancho": 1711,
+    "alto": 1140
   },
   "/media/cuerpo/01": {
     "anchos": [
-      600
+      600,
+      1024
     ],
-    "ancho": 600,
-    "alto": 900
+    "ancho": 1024,
+    "alto": 1536
   },
   "/media/cuerpo/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1488
     ],
-    "ancho": 1200,
-    "alto": 852
+    "ancho": 1488,
+    "alto": 1057
   },
   "/media/cuerpo/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1459
     ],
-    "ancho": 1200,
-    "alto": 887
+    "ancho": 1459,
+    "alto": 1078
   },
   "/media/cuerpo/04": {
     "anchos": [
       600,
-      1200
+      1200,
+      1536
     ],
-    "ancho": 1200,
-    "alto": 800
+    "ancho": 1536,
+    "alto": 1024
   },
   "/media/david-yurman/01": {
     "anchos": [
@@ -247,59 +268,67 @@
   },
   "/media/desigual/miniatura": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 1067
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/desigual-aw-24/miniatura": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 1067
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/dior/miniatura": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 1067
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/duty-dollz-2000/01": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/duty-dollz-2000/02": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/duty-dollz-2000/03": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/duty-dollz-2000/04": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/hbo-house-of-the-dragon/miniatura": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/hoff/miniatura": {
     "anchos": [
@@ -312,24 +341,127 @@
   },
   "/media/hyundai-buldak/01": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/hyundai-buldak/miniatura": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 800
+    "ancho": 1080,
+    "alto": 1440
   },
-  "/media/in-the-flesh/miniatura": {
+  "/media/ia/hbo-house-of-the-dragon/comfy-01": {
+    "anchos": [
+      600,
+      944
+    ],
+    "ancho": 944,
+    "alto": 1104
+  },
+  "/media/ia/hbo-house-of-the-dragon/comfy-02": {
+    "anchos": [
+      600,
+      880
+    ],
+    "ancho": 880,
+    "alto": 1184
+  },
+  "/media/ia/hbo-house-of-the-dragon/comfy-03": {
+    "anchos": [
+      600,
+      832
+    ],
+    "ancho": 832,
+    "alto": 1248
+  },
+  "/media/ia/hbo-house-of-the-dragon/video-01-poster": {
+    "anchos": [
+      600,
+      1200,
+      2000
+    ],
+    "ancho": 2000,
+    "alto": 2500
+  },
+  "/media/ia/hbo-house-of-the-dragon/video-02-poster": {
+    "anchos": [
+      600,
+      1200,
+      2000
+    ],
+    "ancho": 2000,
+    "alto": 2500
+  },
+  "/media/ia/hbo-house-of-the-dragon/video-03-poster": {
+    "anchos": [
+      600,
+      1200,
+      2000
+    ],
+    "ancho": 2000,
+    "alto": 2500
+  },
+  "/media/ia/judeline/cover-2-1-poster": {
+    "anchos": [
+      600,
+      1200,
+      1396
+    ],
+    "ancho": 1396,
+    "alto": 1080
+  },
+  "/media/ia/judeline/tour-isla-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/judeline/tour-piercing-poster": {
+    "anchos": [
+      600,
+      1200,
+      1728
+    ],
+    "ancho": 1728,
+    "alto": 960
+  },
+  "/media/ia/pluto/campo-poster": {
     "anchos": [
       600
     ],
     "ancho": 600,
-    "alto": 1067
+    "alto": 471
+  },
+  "/media/ia/pluto/metal-poster": {
+    "anchos": [
+      600,
+      1200,
+      1472
+    ],
+    "ancho": 1472,
+    "alto": 1152
+  },
+  "/media/ia/pluto/telas-poster": {
+    "anchos": [
+      600
+    ],
+    "ancho": 600,
+    "alto": 471
+  },
+  "/media/in-the-flesh/miniatura": {
+    "anchos": [
+      600,
+      1080
+    ],
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/interrogacion-amor/01": {
     "anchos": [
@@ -379,74 +511,83 @@
   "/media/judeline-en-el-cielo/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/judeline-en-el-cielo/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/judeline-en-el-cielo/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/la-casa-encendida/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1693
     ],
-    "ancho": 1200,
-    "alto": 1619
+    "ancho": 1693,
+    "alto": 2284
   },
   "/media/la-casa-encendida/miniatura": {
     "anchos": [
       600,
-      1200
+      1200,
+      1693
     ],
-    "ancho": 1200,
-    "alto": 1619
+    "ancho": 1693,
+    "alto": 2284
   },
   "/media/la-vuelta/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/la-vuelta/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/la-vuelta/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/la-vuelta/miniatura": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/lexus-adnforum/miniatura": {
     "anchos": [
@@ -459,10 +600,11 @@
   },
   "/media/lexus-takumi/miniatura": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 1067
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/limite/01": {
     "anchos": [
@@ -521,10 +663,11 @@
   "/media/limite/miniatura": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/marinadorciud/01": {
     "anchos": [
@@ -537,10 +680,11 @@
   },
   "/media/mmmad-22/miniatura": {
     "anchos": [
-      600
+      600,
+      1000
     ],
-    "ancho": 600,
-    "alto": 800
+    "ancho": 1000,
+    "alto": 1334
   },
   "/media/muzsi/01": {
     "anchos": [
@@ -554,114 +698,128 @@
   "/media/muzsi/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1600
     ],
-    "ancho": 1200,
-    "alto": 1200
+    "ancho": 1600,
+    "alto": 1600
   },
   "/media/natalia-lacunza/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/natalia-lacunza/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/natalia-lacunza/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/natalia-lacunza/04": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/natalia-lacunza/05": {
     "anchos": [
       600,
-      1200
+      1200,
+      1885
     ],
-    "ancho": 1200,
-    "alto": 688
+    "ancho": 1885,
+    "alto": 1080
   },
   "/media/natalia-lacunza/06": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/niihai/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1500,
+    "alto": 2000
   },
   "/media/niihai/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1500,
+    "alto": 2000
   },
   "/media/niihai/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1500,
+    "alto": 2000
   },
   "/media/niihai/04": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1500,
+    "alto": 2000
   },
   "/media/niihai/poster-1": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1500,
+    "alto": 2000
   },
   "/media/nino-de-las-tres-torres/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1920,
+    "alto": 2560
   },
   "/media/non-portrait/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1500,
+    "alto": 2000
   },
   "/media/olistic/miniatura": {
     "anchos": [
@@ -684,45 +842,51 @@
   "/media/pemau/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1735
     ],
-    "ancho": 1200,
-    "alto": 1200
+    "ancho": 1735,
+    "alto": 1735
   },
   "/media/pluto/miniatura": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 1067
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/puma/01": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/puma/02": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 748
+    "ancho": 1080,
+    "alto": 1347
   },
   "/media/puma/03": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 748
+    "ancho": 1080,
+    "alto": 1347
   },
   "/media/puma/04": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 750
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/recycled-j/01": {
     "anchos": [
@@ -735,66 +899,74 @@
   },
   "/media/recycled-j/02": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 600
+    "ancho": 1080,
+    "alto": 1080
   },
   "/media/reflash-vlex/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/reflash-vlex/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/reflash-vlex/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/reflash-vlex/04": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/reflash-vlex/05": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/reflash-vlex/06": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/reino-de-los-duendes/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1728
     ],
-    "ancho": 1200,
-    "alto": 1778
+    "ancho": 1728,
+    "alto": 2560
   },
   "/media/saiko/01": {
     "anchos": [
@@ -862,18 +1034,20 @@
   "/media/saiko/08": {
     "anchos": [
       600,
-      1200
+      1200,
+      1958
     ],
-    "ancho": 1200,
-    "alto": 600
+    "ancho": 1958,
+    "alto": 979
   },
   "/media/saiko/miniatura": {
     "anchos": [
       600,
-      1200
+      1200,
+      1920
     ],
-    "ancho": 1200,
-    "alto": 675
+    "ancho": 1920,
+    "alto": 1080
   },
   "/media/samantha-hudson/01": {
     "anchos": [
@@ -896,18 +1070,20 @@
   "/media/samantha-hudson/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1512
     ],
-    "ancho": 1200,
-    "alto": 1248
+    "ancho": 1512,
+    "alto": 1572
   },
   "/media/samantha-hudson/04": {
     "anchos": [
       600,
-      1200
+      1200,
+      1620
     ],
-    "ancho": 1200,
-    "alto": 800
+    "ancho": 1620,
+    "alto": 1080
   },
   "/media/solid-melts-into-air/miniatura": {
     "anchos": [
@@ -921,18 +1097,20 @@
   "/media/vision-bags/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1500,
+    "alto": 2000
   },
   "/media/vision-bags/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1536
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1536,
+    "alto": 2048
   },
   "/media/vision-bags/03": {
     "anchos": [
@@ -963,41 +1141,46 @@
   "/media/vlex/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1200
+    "ancho": 1500,
+    "alto": 1500
   },
   "/media/vlex/02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1200
+    "ancho": 1500,
+    "alto": 1500
   },
   "/media/vlex/03": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1200
+    "ancho": 1500,
+    "alto": 1500
   },
   "/media/vlex/04": {
     "anchos": [
       600,
-      1200
+      1200,
+      1500
     ],
-    "ancho": 1200,
-    "alto": 1200
+    "ancho": 1500,
+    "alto": 1500
   },
   "/media/whats-love-got-to-do-with-anything/backfed": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 1067
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/whats-love-got-to-do-with-anything/brand-loyalty": {
     "anchos": [
@@ -1010,10 +1193,11 @@
   },
   "/media/whats-love-got-to-do-with-anything/gdp-ghost": {
     "anchos": [
-      600
+      600,
+      1080
     ],
-    "ancho": 600,
-    "alto": 1067
+    "ancho": 1080,
+    "alto": 1920
   },
   "/media/whats-love-got-to-do-with-anything/goliath-safetensors": {
     "anchos": [
@@ -1063,18 +1247,20 @@
   "/media/whats-love-got-to-do-with-anything/silver-collar-01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1440
     ],
-    "ancho": 1200,
-    "alto": 1500
+    "ancho": 1440,
+    "alto": 1800
   },
   "/media/whats-love-got-to-do-with-anything/silver-collar-02": {
     "anchos": [
       600,
-      1200
+      1200,
+      1440
     ],
-    "ancho": 1200,
-    "alto": 1500
+    "ancho": 1440,
+    "alto": 1800
   },
   "/media/whats-love-got-to-do-with-anything/softwear": {
     "anchos": [
@@ -1106,17 +1292,19 @@
   "/media/worlds-fair/01": {
     "anchos": [
       600,
-      1200
+      1200,
+      1536
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1536,
+    "alto": 2048
   },
   "/media/worlds-fair/miniatura": {
     "anchos": [
       600,
-      1200
+      1200,
+      1536
     ],
-    "ancho": 1200,
-    "alto": 1600
+    "ancho": 1536,
+    "alto": 2048
   }
 }

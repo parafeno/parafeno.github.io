@@ -37,6 +37,9 @@ media:
   - tipo: imagen
     src: /media/nombre-proyecto/01
     alt: "Descripción"
+    # Opcional: grande (por defecto), medio (dos por fila) o pequeno
+    # (tres por fila). Vale para cualquier pieza, no solo imagenes.
+    tamano: medio
 
   # Loop corto sin sonido, alojado aquí mismo. Menos de 10 segundos y
   # menos de 3 MB. El poster es la imagen que se ve mientras carga.

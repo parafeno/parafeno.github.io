@@ -19,12 +19,39 @@ El resultado queda en `_site/`, que no se sube al repositorio. El comando
 borra esa carpeta antes de generarla: si no, las páginas que se renombran o
 se borran se quedarían ahí arrastrándose de una versión a otra.
 
+## Editar desde el navegador
+
+    npm run editor
+
+Abre http://localhost:8090/ai/ (o cualquier página de `/work/`). Es tu
+propia web con una barra de edición abajo a la derecha:
+
+- **Textos**: clic encima y escribe. Título, cliente, líneas de datos,
+  año, usos de IA, herramientas, captions, texto largo y créditos. En las
+  líneas de datos, Intro crea una línea nueva; una línea vacía se borra.
+  En el texto largo, Ctrl+B y Ctrl+I ponen negrita y cursiva.
+- **Fotos y vídeos**: cada pieza lleva unos controles arriba a la
+  izquierda. ⠿ se arrastra para cambiar el orden. L, M y S son el
+  tamaño (todo el ancho, dos por fila, tres por fila); en el móvil todo
+  pasa a ancho completo. × la quita de la página, pero el archivo de
+  `media/` no se borra.
+- **Orden de las entradas** de `/ai/`: arrastra el ⠿ de cada fila.
+- **Guardar**: el botón o Ctrl+S. Escribe en el `.md` respetando los
+  comentarios, y la página se recarga sola cuando se ha regenerado.
+
+Solo funciona en tu ordenador y no publica nada: lo guardado queda en
+`src/` y se sube con un commit, como siempre. Lo que no hace (añadir
+fotos nuevas, crear entradas) se sigue haciendo en los archivos.
+
 ## Dónde está cada cosa
 
     originales/             originales pesados. NO se suben a git
     media/                  versiones optimizadas. Estas sí se suben
     scripts/imagenes.js     conversor de originales/ a media/
     scripts/limpiar.js      borra _site antes de cada build
+    scripts/editor.js       editor local (npm run editor)
+    scripts/editor/         barra de edicion que se inyecta en la pagina
+    src/ia/                 apartado oculto de IA, una entrada por .md
     src/work/               un archivo .md por proyecto
     src/work/_PLANTILLA.md  plantilla para duplicar
     src/_includes/layouts/  esqueletos de página

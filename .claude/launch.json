@@ -4,8 +4,20 @@
     {
       "name": "parafeno-web",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["@11ty/eleventy", "--serve", "--port=8080"],
+      "runtimeArgs": [
+        "@11ty/eleventy",
+        "--serve",
+        "--port=8080"
+      ],
       "port": 8080
+    },
+    {
+      "name": "editor",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/editor.js"
+      ],
+      "port": 8090
     }
   ]
 }

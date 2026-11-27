@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if titulo %}{{ titulo }} — {{ site.nombre }}{% else %}{{ site.nombre }}{% endif %}</title>
   <meta name="description" content="{{ descripcion or site.descripcion }}">
+  {# Paginas que no deben salir en Google (el apartado de IA). Siguen
+     siendo visibles para quien tenga el enlace. #}
+  {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <link rel="stylesheet" href="/assets/css/estilo.css">
+  {% if editor %}<meta name="editor-archivo" content="{{ page.inputPath }}">{% endif %}
 </head>
 <body>
 

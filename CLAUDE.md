@@ -57,6 +57,26 @@ Semplice y alojado en EasyWP.
   `<details>` nativo: el título enlaza a la ficha de la expo, la flecha
   despliega las piezas sin salir de la página. Primer caso real: "Las
   estrellas dicen No" (`src/exposiciones/las-estrellas-dicen-no.md`).
+- Apartado oculto de IA en `/ai/` para clientes que piden trabajo con IA.
+  No sale en el índice ni en ninguna rejilla y lleva `noindex`, pero no es
+  privado: lo ve quien tenga el enlace. Cada entrada es un `.md` propio en
+  `src/ia/` con su página en `/ai/<entrada>/`, con su making of y su media
+  aparte de la ficha pública, que no cambia. `proyecto: <slug>` enlaza a la
+  ficha de `src/work/` y presta su miniatura. Las áreas (imagen, video,
+  vfx, 3d, concepto) están en `src/_data/areasIa.js`. "Concept" separa las
+  previsualizaciones que no llegan a la pieza final, para que el cliente
+  no las confunda con el resultado.
+- Pablo edita textos, orden y tamaños con el editor local
+  (`npm run editor`, `scripts/editor.js`): genera el sitio en `_editor/`
+  con `editor = true` (marca `data-campo` en las plantillas, invisible en
+  la web publicada) y escribe en los `.md` con la librería `yaml`, que
+  conserva los comentarios. Cuando se añada un campo editable a una
+  plantilla, hay que marcarlo con `data-campo` y que `aplicar()` de
+  `scripts/editor.js` sepa escribirlo. A Claude le toca la organización,
+  la resolución, lo responsive y lo nuevo.
+- Tamaño de cada pieza de media: campo `tamano` (grande por defecto,
+  medio = dos por fila, pequeno = tres por fila). En móvil todo a ancho
+  completo.
 - El WordPress de EasyWP sigue vivo hasta que este sitio esté terminado y
   convenza. No se cancela nada antes.
 

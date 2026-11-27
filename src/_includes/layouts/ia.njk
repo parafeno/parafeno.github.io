@@ -1,0 +1,65 @@
+---
+layout: layouts/base.njk
+---
+{# Ficha de una entrada del apartado oculto de IA. Misma estructura que la
+   ficha de un proyecto, mas la lista de usos de IA y el enlace a la ficha
+   original. Como el indice lateral no enlaza a /ai/, arriba va la vuelta. #}
+{% from "partials/media.njk" import pieza with context %}
+{% set original = collections.proyectos | porSlug(proyecto) if proyecto %}
+
+<article class="proyecto">
+
+  <p class="ia-volver"><a href="/ai/">← AI</a></p>
+
+  <h1 class="proyecto-titulo"><span{% if editor %} data-campo="titulo"{% endif %}>{{ titulo }}</span></h1>
+
+  {# En modo editor (npm run editor) se ven todos los campos, aunque esten
+     vacios, para poder escribir en ellos. #}
+  <div class="proyecto-datos">
+    {% if editor %}
+      <p data-campo="cliente" data-placeholder="Client">{{ cliente }}</p>
+      {% for d in datos %}<p data-campo="datos" data-placeholder="Line">{{ d | safe }}</p>{% else %}<p data-campo="datos" data-placeholder="Line"></p>{% endfor %}
+      <p data-campo="anio" data-placeholder="Year">{{ anio }}</p>
+    {% else %}
+      {% if cliente and (cliente | lower) != (titulo | lower) %}<p>{{ cliente }}</p>{% endif %}
+      {% for d in datos %}<p>{{ d | safe }}</p>{% endfor %}
+      {% if anio %}<p>{{ anio }}</p>{% endif %}
+    {% endif %}
+  </div>
+
+  {% if ia and ia.length %}
+    <ul class="ia-usos ia-usos-ficha">
+      {% for u in ia %}
+        <li>
+          <span class="ia-area">{{ areasIa[u.area] or u.area }}</span>
+          <span{% if editor %} data-campo="ia.uso" data-placeholder="What AI did"{% endif %}>{{ u.uso | safe }}</span>
+          {% if u.herramientas or editor %}<span class="ia-herramientas"{% if editor %} data-campo="ia.herramientas" data-placeholder="Tools"{% endif %}>{{ u.herramientas }}</span>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  {% if media and media.length %}
+    <div class="proyecto-media">
+      {% for item in media %}
+        {{ pieza(item, titulo) }}
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  {% if content or editor %}
+    <div class="proyecto-texto prosa"{% if editor %} data-campo="cuerpo" data-placeholder="Text"{% endif %}>{{ content | trim | safe }}</div>
+  {% endif %}
+
+  {% if (creditos and creditos.length) or editor %}
+    <div class="proyecto-creditos">
+      <p>Credits:</p>
+      {% for c in creditos %}<p{% if editor %} data-campo="creditos"{% endif %}>{{ c | safe }}</p>{% else %}{% if editor %}<p data-campo="creditos" data-placeholder="Role:&#10;Name"></p>{% endif %}{% endfor %}
+    </div>
+  {% endif %}
+
+  {% if original %}
+    <p class="ia-original">Final piece: <a href="{{ original.url }}">{{ original.data.titulo }}</a></p>
+  {% endif %}
+
+</article>

@@ -1,0 +1,96 @@
+---
+# ==========================================================================
+# APARTADO DE IA (OCULTO)
+# No sale en el indice ni en ninguna rejilla, y lleva "noindex" para que
+# Google no lo indexe. Pero NO es privado: cualquiera con el enlace lo ve.
+# Para cambiar la direccion, cambia el permalink (por ejemplo a algo
+# menos adivinable como "/ai-7k2/index.html").
+#
+# Que sale aqui: todas las entradas de src/ia/, cada una con su propia
+# pagina en /ai/<entrada>/. Ver src/ia/_PLANTILLA.md.
+# ==========================================================================
+layout: layouts/base.njk
+titulo: "AI"
+permalink: "/ai/index.html"
+noindex: true
+eleventyExcludeFromCollections: true
+intro: "A selection of projects where AI tools were part of the pipeline, for image, video, VFX and 3D. Each entry notes which tasks were AI assisted and how they were combined with CGI, compositing and retouching."
+---
+
+<h1 class="pagina-titulo">AI</h1>
+
+<div class="prosa ia-intro">
+  <p{% if editor %} data-campo="intro"{% endif %}>{{ intro }}</p>
+</div>
+
+{% set proyectos = collections.entradasIa %}
+
+{% if proyectos.length %}
+
+  {# Filtro por area. Sin JavaScript no hace nada y se ve todo. #}
+  <p class="ia-filtro" hidden>
+    <button type="button" data-area="" class="activo">All</button>
+    {% for clave, nombre in areasIa %}
+      <button type="button" data-area="{{ clave }}">{{ nombre }}</button>
+    {% endfor %}
+  </p>
+
+  <ul class="ia-lista">
+    {% for p in proyectos %}
+      <li class="ia-fila" data-areas="{{ p.data.ia | areasIa | join(' ') }}"{% if editor %} data-archivo="{{ p.inputPath }}"{% endif %}>
+
+        {# Sin miniatura propia, se usa la de la ficha original. #}
+        {% set original = collections.proyectos | porSlug(p.data.proyecto) if p.data.proyecto %}
+        {% set mini = p.data.miniatura or (original.data.miniatura if original) %}
+        <a class="ia-imagen" href="{{ p.url }}">
+          {% if mini %}
+            {% imagen mini.src,
+                      mini.alt or p.data.titulo,
+                      "(max-width: 600px) 100vw, 280px" %}
+          {% endif %}
+        </a>
+
+        <div class="ia-texto">
+          <p class="ia-titulo"><a href="{{ p.url }}">{{ p.data.titulo }}</a></p>
+          <p class="ia-meta">
+            {%- if p.data.cliente and (p.data.cliente | lower) != (p.data.titulo | lower) %}{{ p.data.cliente }} · {% endif -%}
+            {{ p.data.anio }}
+          </p>
+          <ul class="ia-usos">
+            {% for u in p.data.ia %}
+              <li>
+                <span class="ia-area">{{ areasIa[u.area] or u.area }}</span>
+                {{ u.uso | safe }}
+                {% if u.herramientas %}<span class="ia-herramientas">{{ u.herramientas }}</span>{% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+
+      </li>
+    {% endfor %}
+  </ul>
+
+  <script>
+    // Filtro: al pulsar un area se ocultan las filas que no la tienen.
+    (function () {
+      var filtro = document.querySelector(".ia-filtro");
+      var filas = document.querySelectorAll(".ia-fila");
+      filtro.hidden = false;
+      filtro.addEventListener("click", function (e) {
+        var boton = e.target.closest("button");
+        if (!boton) return;
+        var area = boton.dataset.area;
+        filtro.querySelectorAll("button").forEach(function (b) {
+          b.classList.toggle("activo", b === boton);
+        });
+        filas.forEach(function (f) {
+          f.hidden = area && f.dataset.areas.split(" ").indexOf(area) === -1;
+        });
+      });
+    })();
+  </script>
+
+{% else %}
+  <p class="etiqueta">No projects yet.</p>
+{% endif %}

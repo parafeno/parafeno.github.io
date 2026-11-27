@@ -5,3 +5,6 @@ _site
 # Los originales pesados no entran nunca en el repositorio.
 # Solo se sube lo que genera 'npm run imagenes' dentro de media/.
 originales
+
+# Sitio generado para el editor local (npm run editor). No se publica.
+_editor

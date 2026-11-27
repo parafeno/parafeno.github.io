@@ -7,7 +7,9 @@
 {% macro pieza(item, alt_por_defecto = "") %}
   {% set ratio = item.ratio or "16 / 9" %}
 
-  <figure class="media media--{{ item.tipo }}">
+  {# "tamano": grande (por defecto, todo el ancho), medio (dos por fila) o
+     pequeno (tres por fila). En movil todo pasa a ancho completo. #}
+  <figure class="media media--{{ item.tipo }}{% if item.tamano and item.tamano != 'grande' %} media--{{ item.tamano }}{% endif %}">
 
     {% if item.tipo == "imagen" %}
       {% imagen item.src, item.alt or alt_por_defecto %}
@@ -41,6 +43,6 @@
       </video>
     {% endif %}
 
-    {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
+    {% if item.caption or editor %}<figcaption{% if editor %} data-campo="caption"{% endif %}>{{ item.caption }}</figcaption>{% endif %}
   </figure>
 {% endmacro %}

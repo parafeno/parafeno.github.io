@@ -88,8 +88,15 @@ async function main() {
     }
 
     // Nunca agrandamos una imagen: solo generamos los anchos que caben.
+    // Si el original queda entre dos anchos (por ejemplo 944 px, entre 600
+    // y 1200), se anade tambien su ancho real: si no, la version mas
+    // grande seria la de 600 y se perderia resolucion sin motivo. Solo si
+    // es al menos un 15% mayor: 612 frente a 600 no aporta nada.
     let anchos = ANCHOS.filter((a) => a <= meta.width);
-    if (anchos.length === 0) anchos = [meta.width];
+    const mayorPrevisto = anchos.length ? Math.max(...anchos) : 0;
+    if (meta.width < ANCHOS[ANCHOS.length - 1] && meta.width > mayorPrevisto * 1.15) {
+      anchos.push(meta.width);
+    }
 
     const carpetaSalida = path.join(DESTINO, path.dirname(relativa));
     fs.mkdirSync(carpetaSalida, { recursive: true });
