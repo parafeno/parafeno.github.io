@@ -7,7 +7,7 @@ proyecto: olistic
 orden: 30
 datos:
   - "Olistic Next"
-  - "Animation for web andsocial media"
+  - "Animation for web and social media"
 ia:
   - area: concepto
     uso: "AI previs during the concept phase, to explore look, lighting and camera before production. Not part of the final piece."
@@ -16,7 +16,9 @@ media:
   - tipo: video
     src: /media/ia/olistic/upscaled-12.mp4
     poster: /media/ia/olistic/upscaled-12-poster-600.webp
-    ratio: "1152 / 1472"
+    # El archivo es 1152 x 1472, algo mas ancho que los demas. Con el mismo
+    # ratio que el resto miden todos igual; se recorta ~2% por cada lado.
+    ratio: "896 / 1184"
   - tipo: video
     src: /media/ia/olistic/sale.mp4
     poster: /media/ia/olistic/sale-poster-600.webp

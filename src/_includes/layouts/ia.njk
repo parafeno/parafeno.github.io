@@ -17,7 +17,8 @@ layout: layouts/base.njk
      vacios, para poder escribir en ellos. #}
   <div class="proyecto-datos">
     {% if editor %}
-      <p data-campo="cliente" data-placeholder="Client">{{ cliente }}</p>
+      {# El cliente solo se ve si no repite el titulo (ver abajo). #}
+      {% if (cliente | lower) != (titulo | lower) %}<p data-campo="cliente" data-placeholder="Client">{{ cliente }}</p>{% endif %}
       {% for d in datos %}<p data-campo="datos" data-placeholder="Line">{{ d | safe }}</p>{% else %}<p data-campo="datos" data-placeholder="Line"></p>{% endfor %}
       <p data-campo="anio" data-placeholder="Year">{{ anio }}</p>
     {% else %}
@@ -51,12 +52,7 @@ layout: layouts/base.njk
     <div class="proyecto-texto prosa"{% if editor %} data-campo="cuerpo" data-placeholder="Text"{% endif %}>{{ content | trim | safe }}</div>
   {% endif %}
 
-  {% if (creditos and creditos.length) or editor %}
-    <div class="proyecto-creditos">
-      <p>Credits:</p>
-      {% for c in creditos %}<p{% if editor %} data-campo="creditos"{% endif %}>{{ c | safe }}</p>{% else %}{% if editor %}<p data-campo="creditos" data-placeholder="Role:&#10;Name"></p>{% endif %}{% endfor %}
-    </div>
-  {% endif %}
+  {# Sin creditos: ya estan en la ficha original, enlazada aqui debajo. #}
 
   {% if original %}
     <p class="ia-original">Final piece: <a href="{{ original.url }}">{{ original.data.titulo }}</a></p>

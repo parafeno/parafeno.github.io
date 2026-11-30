@@ -5,9 +5,7 @@ anio: 2023
 # Ficha original en /work/judeline/. Si se borra esta linea, no se enlaza.
 proyecto: judeline
 orden: 20
-datos:
-  - "2+1"
-  - "Digital cover, visualizer"
+# Sin "datos": lo dicen ya las lineas de "ia".
 ia:
   - area: imagen
     uso: "Cover artwork for the single 2+1."
@@ -17,6 +15,8 @@ ia:
 media:
   - tipo: comparar
     ratio: "1 / 1"
+    # Al cargar se ve primero "despues" (AI) y luego rota como siempre.
+    empieza: despues
     antes:
       src: /media/ia/judeline/init
       etiqueta: "3D"

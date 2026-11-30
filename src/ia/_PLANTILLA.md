@@ -28,7 +28,7 @@ datos:
   - "Animation for social media"
 
 # Que hizo la IA. Una linea por uso; un mismo proyecto puede tener varias
-# areas. "area" es una de: imagen, video, vfx, concepto (lista en
+# areas. "area" es una de: imagen, video, vfx, 3d, concepto (lista en
 # src/_data/areasIa.js). "herramientas" es opcional.
 ia:
   - area: imagen
@@ -53,11 +53,7 @@ media:
     id: "123456789"
     ratio: "16 / 9"
     caption: "Breakdown"
-
-creditos:
-  - |
-    Studio:
-    Nombre del estudio
+# Sin "creditos": esta pagina no los ensena, ya estan en la ficha original.
 ---
 
 Texto del making of. Puede ser un parrafo o veinte, o ninguno.

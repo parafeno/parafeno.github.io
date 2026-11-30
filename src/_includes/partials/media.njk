@@ -59,7 +59,7 @@
       {# Antes / despues: la capa "despues" se va desvelando de izquierda a
          derecha, se para, y vuelve. Todo en CSS (ver .comparar en
          estilo.css); el script de base.njk solo sincroniza los videos. #}
-      <div class="comparar" style="aspect-ratio: {{ ratio }}; --ratio: {{ ratio }}">
+      <div class="comparar{% if item.empieza == "despues" %} comparar--empieza-despues{% endif %}" style="aspect-ratio: {{ ratio }}; --ratio: {{ ratio }}">
         <div class="comparar-capa comparar-antes">{{ capaComparar(item.antes, alt_por_defecto) }}</div>
         <div class="comparar-capa comparar-despues">{{ capaComparar(item.despues, alt_por_defecto) }}</div>
         <span class="comparar-linea" aria-hidden="true"></span>

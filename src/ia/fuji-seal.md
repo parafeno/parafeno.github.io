@@ -3,14 +3,10 @@ titulo: "Fuji Seal"
 cliente: "Fuji Seal"
 anio: 2025 # REVISAR: sale de la fecha de los frames (abril 2025)
 orden: 50
-datos:
-  - "Concept phase"
+# Sin "datos": "Concept phase" repetia lo que ya dice la linea de "ia".
 ia:
   - area: concepto
     uso: "AI previs during the concept phase, to explore look, lighting and camera before production. Not part of the final piece."
-  - area: video
-    uso: "Concept frames animated with image-to-video to test camera moves and how the film behaves in motion."
-    herramientas: "ComfyUI, MiniMax"
 # No hay ficha original en /work/, asi que la miniatura va aqui: el poster
 # del primer video. Cambiala por otra imagen si prefieres.
 miniatura:

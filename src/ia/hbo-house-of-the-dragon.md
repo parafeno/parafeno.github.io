@@ -11,8 +11,8 @@ datos:
   - "Post Odyssey"
   - "Animation for social media"
 ia:
-  - area: imagen
-    uso: "AI assisted 3D assets."
+  - area: 3d
+    uso: "AI assisted 3D assets from photos."
 # Sin "miniatura" se usa la de la ficha original.
 media:
   # Antes / despues animado: "despues" se desvela de izquierda a derecha.

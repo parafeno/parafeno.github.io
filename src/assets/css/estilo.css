@@ -217,6 +217,9 @@ p { margin: 0 0 1.15em; }
   display: block;
   width: 100%;
   max-width: calc(var(--alto-max) * var(--ratio, 16 / 9));
+  /* Si el "ratio" del .md no coincide con el del archivo, se recorta un
+     poco por los bordes en vez de dejar bandas negras. */
+  object-fit: cover;
 }
 
 .media .encaje {
@@ -305,6 +308,12 @@ p { margin: 0 0 1.15em; }
   animation: comparar-etiqueta-antes var(--comparar-duracion) infinite;
 }
 .comparar-etiqueta--despues { animation-name: comparar-etiqueta-despues; }
+/* "empieza: despues" en el .md: la animacion arranca ya en el 42%, con la
+   capa "despues" entera, y desde ahi sigue rotando igual. */
+.comparar--empieza-despues,
+.comparar--empieza-despues .comparar-etiqueta {
+  animation-delay: calc(var(--comparar-duracion) * -0.42);
+}
 
 @keyframes comparar-barrido {
   0%, 15%   { --pos: 0%;   animation-timing-function: ease-in-out; }

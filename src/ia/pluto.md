@@ -9,7 +9,7 @@ datos:
   - "Miss Espacial 2027"
 ia:
   - area: video
-    uso: "Logo animation for Miss Espacial 2027."
+    uso: "AI found footage."
 # Sin "miniatura" se usa la de la ficha original.
 media:
   - tipo: video
