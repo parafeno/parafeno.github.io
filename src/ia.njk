@@ -23,7 +23,10 @@ intro: "A selection of projects where AI tools were part of the pipeline, for im
   <p{% if editor %} data-campo="intro"{% endif %}>{{ intro }}</p>
 </div>
 
-{% set proyectos = collections.entradasIa %}
+{# Por defecto, de mas antiguo a mas nuevo. Como solo hay ano, dentro del
+   mismo ano manda "orden": el "orden" mas alto es el mas antiguo de ese
+   ano (va primero). La flecha invierte la lista entera, ano y "orden". #}
+{% set proyectos = collections.entradasIa | sort(false, true, "data.anio") %}
 
 {% if proyectos.length %}
 
@@ -33,11 +36,12 @@ intro: "A selection of projects where AI tools were part of the pipeline, for im
     {% for clave, nombre in areasIa %}
       <button type="button" data-area="{{ clave }}">{{ nombre }}</button>
     {% endfor %}
+    <button type="button" class="ia-orden" aria-label="Oldest first" title="Oldest first">&uarr;</button>
   </p>
 
   <ul class="ia-lista">
     {% for p in proyectos %}
-      <li class="ia-fila" data-areas="{{ p.data.ia | areasIa | join(' ') }}"{% if editor %} data-archivo="{{ p.inputPath }}"{% endif %}>
+      <li class="ia-fila" data-areas="{{ p.data.ia | areasIa | join(' ') }}" data-anio="{{ p.data.anio }}" data-pos="{{ loop.index0 }}"{% if editor %} data-archivo="{{ p.inputPath }}"{% endif %}>
 
         {# Sin miniatura propia, se usa la de la ficha original. #}
         {% set original = collections.proyectos | porSlug(p.data.proyecto) if p.data.proyecto %}
@@ -78,15 +82,37 @@ intro: "A selection of projects where AI tools were part of the pipeline, for im
       var filas = document.querySelectorAll(".ia-fila");
       filtro.hidden = false;
       filtro.addEventListener("click", function (e) {
-        var boton = e.target.closest("button");
+        var boton = e.target.closest("button[data-area]");
         if (!boton) return;
         var area = boton.dataset.area;
-        filtro.querySelectorAll("button").forEach(function (b) {
+        filtro.querySelectorAll("button[data-area]").forEach(function (b) {
           b.classList.toggle("activo", b === boton);
         });
         filas.forEach(function (f) {
           f.hidden = area && f.dataset.areas.split(" ").indexOf(area) === -1;
         });
+      });
+    })();
+
+    // Orden por fecha: la flecha alterna entre antiguo primero (por
+    // defecto) y nuevo primero. Invierte la lista entera, tambien el orden
+    // dentro de cada ano, para que siempre sea cronologico.
+    (function () {
+      var boton = document.querySelector(".ia-orden");
+      var lista = document.querySelector(".ia-lista");
+      var nuevoPrimero = false;
+      boton.addEventListener("click", function () {
+        nuevoPrimero = !nuevoPrimero;
+        var filas = Array.prototype.slice.call(lista.children);
+        filas.sort(function (a, b) {
+          var d = a.dataset.pos - b.dataset.pos;
+          return nuevoPrimero ? -d : d;
+        });
+        filas.forEach(function (f) { lista.appendChild(f); });
+        var texto = nuevoPrimero ? "Newest first" : "Oldest first";
+        boton.innerHTML = nuevoPrimero ? "&darr;" : "&uarr;";
+        boton.setAttribute("aria-label", texto);
+        boton.title = texto;
       });
     })();
   </script>

@@ -13,7 +13,7 @@ layout: layouts/base.njk
   </div>
 
   {% if foto %}
-    <div class="proyecto-media">
+    <div class="proyecto-media{% if altoIgual %} proyecto-media--alto-igual{% endif %}"{% if altoIgual > 1 %} style="--alto-fila: min(var(--alto-max), {{ (116 / altoIgual) | round(1) }}cqi)"{% endif %}>
       <figure class="media">
         {% imagen foto.src, foto.alt or titulo %}
       </figure>

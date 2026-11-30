@@ -28,7 +28,7 @@ datos:
   - "Animation for social media"
 
 # Que hizo la IA. Una linea por uso; un mismo proyecto puede tener varias
-# areas. "area" es una de: imagen, video, vfx, 3d, concepto (lista en
+# areas. "area" es una de: imagen, video, vfx, concepto (lista en
 # src/_data/areasIa.js). "herramientas" es opcional.
 ia:
   - area: imagen

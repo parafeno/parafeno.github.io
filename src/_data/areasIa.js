@@ -6,7 +6,6 @@ module.exports = {
   imagen: "Image",
   video: "Video",
   vfx: "VFX",
-  "3d": "3D",
   // Previsualizaciones de la fase de concepto que no llegan a la pieza
   // final. Van aparte para que el cliente no las confunda con el resultado.
   concepto: "Concept"

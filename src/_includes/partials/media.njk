@@ -1,8 +1,22 @@
 {# ------------------------------------------------------------------
    Macro que dibuja UNA pieza de media dentro de un proyecto.
-   Entiende cuatro tipos: imagen, vimeo, youtube y video (archivo suelto).
+   Entiende cinco tipos: imagen, vimeo, youtube, video (archivo suelto)
+   y comparar (antes / despues animado).
    Si algun dia cambias de sistema de video, se toca solo este archivo.
    ------------------------------------------------------------------ #}
+
+{# Una de las dos capas de una pieza "comparar": imagen o video segun
+   la extension de src. #}
+{% macro capaComparar(capa, alt) %}
+  {% if ".mp4" in capa.src %}
+    <video {% if capa.poster %}poster="{{ capa.poster }}"{% endif %}
+           playsinline muted loop autoplay preload="auto">
+      <source src="{{ capa.src }}" type="video/mp4">
+    </video>
+  {% else %}
+    {% imagen capa.src, capa.alt or alt %}
+  {% endif %}
+{% endmacro %}
 
 {% macro pieza(item, alt_por_defecto = "") %}
   {% set ratio = item.ratio or "16 / 9" %}
@@ -41,6 +55,18 @@
         {% if item.webm %}<source src="{{ item.webm }}" type="video/webm">{% endif %}
         <source src="{{ item.src }}" type="video/mp4">
       </video>
+    {% elif item.tipo == "comparar" %}
+      {# Antes / despues: la capa "despues" se va desvelando de izquierda a
+         derecha, se para, y vuelve. Todo en CSS (ver .comparar en
+         estilo.css); el script de base.njk solo sincroniza los videos. #}
+      <div class="comparar" style="aspect-ratio: {{ ratio }}; --ratio: {{ ratio }}">
+        <div class="comparar-capa comparar-antes">{{ capaComparar(item.antes, alt_por_defecto) }}</div>
+        <div class="comparar-capa comparar-despues">{{ capaComparar(item.despues, alt_por_defecto) }}</div>
+        <span class="comparar-linea" aria-hidden="true"></span>
+        {% if item.antes.etiqueta %}<span class="comparar-etiqueta comparar-etiqueta--antes">{{ item.antes.etiqueta }}</span>{% endif %}
+        {% if item.despues.etiqueta %}<span class="comparar-etiqueta comparar-etiqueta--despues">{{ item.despues.etiqueta }}</span>{% endif %}
+      </div>
+
     {% endif %}
 
     {% if item.caption or editor %}<figcaption{% if editor %} data-campo="caption"{% endif %}>{{ item.caption }}</figcaption>{% endif %}

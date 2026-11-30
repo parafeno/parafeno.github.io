@@ -19,6 +19,9 @@
   --linea:       #e0e0e0;   /* filetes de separacion */
 
   --tipo: "Times New Roman", Times, Georgia, serif;
+  /* Letra de las etiquetas encima de la imagen (Photo / AI edit). */
+  --tipo-etiqueta: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --etiqueta-color: rgba(255, 255, 255, 0.82);
   --cuerpo: 17px;
   --interlinea: 1.45;
 
@@ -29,6 +32,10 @@
   --ancho-texto: 68ch;
   --proporcion-miniatura: 4 / 3;
   --alto-max: 76vh;         /* ninguna pieza pasa de esta altura en pantalla */
+  /* Alto comun de las piezas con "altoIgual: true". 38cqi es el 38% del
+     ancho de la columna: caben unos tres verticales 4:5 por fila. Con
+     "altoIgual: 2" (o 4...) la plantilla lo recalcula para ese numero. */
+  --alto-fila: min(48vh, 38cqi);
 }
 
 /* ---- Fondo oscuro: descomenta y comenta el bloque de arriba --------
@@ -224,6 +231,108 @@ p { margin: 0 0 1.15em; }
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+/* Fichas con "altoIgual: true": todas las piezas miden lo mismo de alto
+   (--alto-fila) y cada una toma el ancho que le dan sus proporciones, asi
+   que caben tantas por fila como quepan. Aqui se ignora "tamano". */
+.proyecto-media--alto-igual { container-type: inline-size; }
+.proyecto-media--alto-igual .media { width: auto; max-width: 100%; }
+.proyecto-media--alto-igual .media img,
+.proyecto-media--alto-igual .media video {
+  height: var(--alto-fila);
+  width: auto;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+
+/* ---------- Antes / despues (tipo: comparar) ------------------------
+   Dos capas una encima de otra. La de "despues" se recorta con clip-path
+   y --pos dice hasta donde se ve (0% = nada, 100% = entera). La animacion
+   mueve --pos: espera, barre de izquierda a derecha, espera y vuelve.
+   Las etiquetas cambian a mitad de cada barrido.
+   --comparar-duracion es la vuelta completa. */
+@property --pos {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 0%;
+}
+.comparar {
+  --comparar-duracion: 9s;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: calc(var(--alto-max) * var(--ratio, 1));
+  background: var(--marco);
+  animation: comparar-barrido var(--comparar-duracion) infinite;
+}
+.comparar-capa { position: absolute; inset: 0; }
+/* Las dos capas se estiran al mismo marco para que coincidan pixel a
+   pixel aunque los archivos tengan proporciones algo distintas. */
+.media .comparar .comparar-capa > img,
+.media .comparar .comparar-capa > video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: fill;
+}
+.comparar-despues { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.comparar-linea {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 1px;
+  margin-left: -0.5px;
+  background: #fff;
+  opacity: 0.85;
+}
+/* Etiquetas "Photo" / "AI edit": sin caja, palo seco pequeno en blanco
+   translucido. La sombra suave las hace legibles sobre fondos claros. */
+.comparar-etiqueta {
+  position: absolute;
+  left: 0.9em;
+  bottom: 0.8em;
+  color: var(--etiqueta-color);
+  font-family: var(--tipo-etiqueta);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 0 1px rgba(0, 0, 0, 0.45), 0 0 6px rgba(0, 0, 0, 0.5);
+  animation: comparar-etiqueta-antes var(--comparar-duracion) infinite;
+}
+.comparar-etiqueta--despues { animation-name: comparar-etiqueta-despues; }
+
+@keyframes comparar-barrido {
+  0%, 15%   { --pos: 0%;   animation-timing-function: ease-in-out; }
+  42%, 65%  { --pos: 100%; animation-timing-function: ease-in-out; }
+  92%, 100% { --pos: 0%; }
+}
+@keyframes comparar-etiqueta-antes {
+  0%, 27%   { opacity: 1; }
+  30%, 77%  { opacity: 0; }
+  80%, 100% { opacity: 1; }
+}
+@keyframes comparar-etiqueta-despues {
+  0%, 27%   { opacity: 0; }
+  30%, 77%  { opacity: 1; }
+  80%, 100% { opacity: 0; }
+}
+/* Quien pide menos movimiento ve las dos mitades quietas, cada una con
+   su etiqueta en su lado. */
+@media (prefers-reduced-motion: reduce) {
+  .comparar, .comparar-etiqueta { animation: none; }
+  .comparar { --pos: 50%; }
+  .comparar-etiqueta--despues { left: auto; right: 0.9em; }
+}
+
+.proyecto-media--alto-igual .comparar {
+  height: var(--alto-fila);
+  width: auto;
+  max-width: 100%;
 }
 
 .media figcaption {
@@ -433,6 +542,10 @@ p { margin: 0 0 1.15em; }
   .rejilla { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
 
   .media--medio, .media--pequeno { width: 100%; }
+  .proyecto-media--alto-igual .media { width: 100%; }
+  .proyecto-media--alto-igual .comparar { width: 100%; height: auto; }
+  .proyecto-media--alto-igual .media img,
+  .proyecto-media--alto-igual .media video { width: 100%; height: auto; }
 
   /* En la portada no hay contenido entre la marca y el indice: el filete
      de separacion solo tiene sentido cuando el indice viene detras de un

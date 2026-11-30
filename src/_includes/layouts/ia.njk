@@ -40,7 +40,7 @@ layout: layouts/base.njk
   {% endif %}
 
   {% if media and media.length %}
-    <div class="proyecto-media">
+    <div class="proyecto-media{% if altoIgual %} proyecto-media--alto-igual{% endif %}"{% if altoIgual > 1 %} style="--alto-fila: min(var(--alto-max), {{ (116 / altoIgual) | round(1) }}cqi)"{% endif %}>
       {% for item in media %}
         {{ pieza(item, titulo) }}
       {% endfor %}

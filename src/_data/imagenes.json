@@ -355,6 +355,92 @@
     "ancho": 1080,
     "alto": 1440
   },
+  "/media/ia/dior/bote-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/dior/canon-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/fuji-seal/01-poster": {
+    "anchos": [
+      600,
+      1200,
+      1472
+    ],
+    "ancho": 1472,
+    "alto": 704
+  },
+  "/media/ia/fuji-seal/02-poster": {
+    "anchos": [
+      600,
+      1200,
+      1472
+    ],
+    "ancho": 1472,
+    "alto": 704
+  },
+  "/media/ia/fuji-seal/03-poster": {
+    "anchos": [
+      600,
+      1200,
+      1472
+    ],
+    "ancho": 1472,
+    "alto": 704
+  },
+  "/media/ia/fuji-seal/04-poster": {
+    "anchos": [
+      600,
+      1200,
+      1472
+    ],
+    "ancho": 1472,
+    "alto": 704
+  },
+  "/media/ia/fuji-seal/05-poster": {
+    "anchos": [
+      600,
+      1200,
+      1472
+    ],
+    "ancho": 1472,
+    "alto": 704
+  },
+  "/media/ia/fuji-seal/06-poster": {
+    "anchos": [
+      600,
+      1200,
+      1472
+    ],
+    "ancho": 1472,
+    "alto": 704
+  },
+  "/media/ia/hbo-house-of-the-dragon/azul": {
+    "anchos": [
+      600,
+      832
+    ],
+    "ancho": 832,
+    "alto": 1248
+  },
+  "/media/ia/hbo-house-of-the-dragon/comfy-01-2x3": {
+    "anchos": [
+      600,
+      736
+    ],
+    "ancho": 736,
+    "alto": 1104
+  },
   "/media/ia/hbo-house-of-the-dragon/comfy-01": {
     "anchos": [
       600,
@@ -378,6 +464,22 @@
     ],
     "ancho": 832,
     "alto": 1248
+  },
+  "/media/ia/hbo-house-of-the-dragon/patio-2x3": {
+    "anchos": [
+      600,
+      900
+    ],
+    "ancho": 900,
+    "alto": 1350
+  },
+  "/media/ia/hbo-house-of-the-dragon/patio": {
+    "anchos": [
+      600,
+      1080
+    ],
+    "ancho": 1080,
+    "alto": 1350
   },
   "/media/ia/hbo-house-of-the-dragon/video-01-poster": {
     "anchos": [
@@ -406,6 +508,39 @@
     "ancho": 2000,
     "alto": 2500
   },
+  "/media/ia/hoff/cuero-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/hoff/suela-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/hoff/zapato-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/judeline/5": {
+    "anchos": [
+      600,
+      1200,
+      2000
+    ],
+    "ancho": 2000,
+    "alto": 2000
+  },
   "/media/ia/judeline/cover-2-1-poster": {
     "anchos": [
       600,
@@ -414,6 +549,13 @@
     ],
     "ancho": 1396,
     "alto": 1080
+  },
+  "/media/ia/judeline/init": {
+    "anchos": [
+      512
+    ],
+    "ancho": 512,
+    "alto": 512
   },
   "/media/ia/judeline/tour-isla-poster": {
     "anchos": [
@@ -431,6 +573,132 @@
     ],
     "ancho": 1728,
     "alto": 960
+  },
+  "/media/ia/lexus-adnforum/lexus-02-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/lexus-adnforum/lexus-03-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/lexus-adnforum/lexus-06-poster": {
+    "anchos": [
+      600,
+      1200
+    ],
+    "ancho": 1200,
+    "alto": 670
+  },
+  "/media/ia/mad-cool/barrido-01-poster": {
+    "anchos": [
+      600,
+      1200,
+      1920
+    ],
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "/media/ia/mad-cool/barrido-02-poster": {
+    "anchos": [
+      600,
+      1200,
+      1920
+    ],
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "/media/ia/mad-cool/lineas-01-poster": {
+    "anchos": [
+      600,
+      1200,
+      1920
+    ],
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "/media/ia/mad-cool/lineas-02-poster": {
+    "anchos": [
+      600,
+      1200,
+      1920
+    ],
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "/media/ia/mad-cool/motivos-01-poster": {
+    "anchos": [
+      600,
+      1200,
+      1920
+    ],
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "/media/ia/mad-cool/motivos-02-poster": {
+    "anchos": [
+      600,
+      1200,
+      1920
+    ],
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "/media/ia/olistic/513-poster": {
+    "anchos": [
+      600,
+      896
+    ],
+    "ancho": 896,
+    "alto": 1184
+  },
+  "/media/ia/olistic/515-poster": {
+    "anchos": [
+      600,
+      896
+    ],
+    "ancho": 896,
+    "alto": 1184
+  },
+  "/media/ia/olistic/517-poster": {
+    "anchos": [
+      600,
+      896
+    ],
+    "ancho": 896,
+    "alto": 1184
+  },
+  "/media/ia/olistic/entra-poster": {
+    "anchos": [
+      600,
+      896
+    ],
+    "ancho": 896,
+    "alto": 1184
+  },
+  "/media/ia/olistic/sale-poster": {
+    "anchos": [
+      600,
+      896
+    ],
+    "ancho": 896,
+    "alto": 1184
+  },
+  "/media/ia/olistic/upscaled-12-poster": {
+    "anchos": [
+      600,
+      1152
+    ],
+    "ancho": 1152,
+    "alto": 1472
   },
   "/media/ia/pluto/campo-poster": {
     "anchos": [

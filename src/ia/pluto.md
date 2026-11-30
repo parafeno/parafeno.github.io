@@ -4,7 +4,7 @@ cliente: "Pluto"
 anio: 2026
 # Ficha original en /work/pluto/. Si se borra esta linea, no se enlaza.
 proyecto: pluto
-orden: 10
+orden: 20
 datos:
   - "Miss Espacial 2027"
 ia:

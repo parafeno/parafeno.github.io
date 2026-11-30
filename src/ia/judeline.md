@@ -4,7 +4,7 @@ cliente: "Judeline"
 anio: 2023
 # Ficha original en /work/judeline/. Si se borra esta linea, no se enlaza.
 proyecto: judeline
-orden: 10
+orden: 20
 datos:
   - "2+1"
   - "Digital cover, visualizer"
@@ -15,10 +15,14 @@ ia:
     uso: "Visuals for the live tour."
 # Sin "miniatura" se usa la de la ficha original.
 media:
-  - tipo: video
-    src: /media/ia/judeline/cover-2-1.mp4
-    poster: /media/ia/judeline/cover-2-1-poster-1200.webp
-    ratio: "1396 / 1080"
+  - tipo: comparar
+    ratio: "1 / 1"
+    antes:
+      src: /media/ia/judeline/init
+      etiqueta: "3D"
+    despues:
+      src: /media/ia/judeline/5
+      etiqueta: "AI"
   - tipo: video
     src: /media/ia/judeline/tour-isla.mp4
     poster: /media/ia/judeline/tour-isla-poster-1200.webp

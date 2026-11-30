@@ -96,5 +96,20 @@
 
 </div>
 
+<script>
+  /* Piezas "comparar" con video: el de "despues" sigue al de "antes" para
+     que los dos fotogramas coincidan bajo la linea del barrido. */
+  document.querySelectorAll(".comparar").forEach(function (c) {
+    var v = c.querySelectorAll("video");
+    if (v.length < 2) return;
+    var a = v[0], b = v[1];
+    a.addEventListener("timeupdate", function () {
+      if (!b.duration) return;
+      var t = Math.min(a.currentTime, b.duration - 0.05);
+      if (Math.abs(b.currentTime - t) > 0.06) b.currentTime = t;
+      if (b.paused && !a.paused) b.play();
+    });
+  });
+</script>
 </body>
 </html>
