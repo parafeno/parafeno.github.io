@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Amigo invisible</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:#c4122f;color:#fff;font-family:Helvetica,Arial,sans-serif;font-size:19px;line-height:1.45;text-align:center}
+#m{max-width:440px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:36px;line-height:1.1;margin:0 0 22px}
+p{margin:0 0 18px}
+.caja{position:relative;width:180px;height:150px;margin:0 auto 26px;background:#ffd23f}
+.caja i{position:absolute;display:block;background:#8f0a20}
+.caja .v{left:78px;top:0;width:24px;height:150px}
+.caja .h{left:0;top:52px;width:180px;height:24px}
+button{display:block;width:100%;padding:17px 10px;border:0;border-radius:10px;background:#ffd23f;color:#3a0610;font-family:inherit;font-size:20px;font-weight:bold;cursor:pointer;-webkit-appearance:none}
+#res{background:#fff;color:#3a0610;border-radius:12px;padding:26px 16px}
+#quien{color:#c4122f;font-size:36px;line-height:1.15;font-weight:bold;margin:0 0 18px;word-wrap:break-word}
+</style></head><body><div id="m">
+<h1>Amigo invisible</h1>
+<div id="ini"><div class="caja"><i class="v"></i><i class="h"></i></div>
+<p id="hola">Cargando...</p><button id="ver" type="button" style="display:none">Ver a quién regalo</button></div>
+<div id="res" style="display:none"><p>Te toca regalar a:</p><p id="quien"></p><p>Guárdate el secreto. Si se te olvida, vuelve a abrir tu enlace.</p><button id="ocultar" type="button">Ocultar</button></div>
+<noscript><p>Activa JavaScript en el navegador para ver tu resultado.</p></noscript>
+</div><script>
+// JavaScript antiguo (ES5) a propósito: tiene que abrir en móviles viejos
+(function(){
+var D={"0a55e1462941aefd": "5cefbde2014e98819daf0930ae72b3f59bf5309d9eb8411b7cff4777de831b234ae31f02179a1afd07e94a28d291850c478d5edc569038fd7774b89ac268163e", "2adaf8a2a95e54c7": "25ec67fe4886518e48b38bda19a570381803c4fab4c71e19b3c334066b29a0c0f5fd04a211c1aba470a1726e326719c8b989e1e31e1451a8482fee3ea2de8406", "54b4c10173f94895": "49411e1fe4dff2b13d7b15e144666b0a1715bca311cbfdff292049d46ed83ebeecb53bef62a172b8bf0deb21e568da223eb743777e10f1de83abc410eef482f2", "677c45ecdf4550ec": "371062104f8a5381d04786d7749785f4b77c6701ff0dc3b65aa125f91a2c8c035c8bab7c88ab2890a8c8d5e0ee16438843cd6227126f115b2bb4406d12d67b36", "95296cbdee5ac621": "9f575ca49d2300769cb224e450796e46a4523f5b6aae82a55950e3855128cb1af743fc0b1ad7f8dbd04c3421482a0703e690aeec6cde5713e422207fca8a3a9f", "c6995475880cecdf": "64f37da68f6d97041ee42d7391edd827549f7dad68c40dc11bdd6c42d8a89371430db0ace292f1dc4e3fa972a4ca0c9f6f09a783c8decf1820d05b258d518af7", "c97f65a741ea9f20": "7e1c2d7e523626b180e50fbcafb3dbcbb4149e9ac002c9bbe63c7699ee9ee089656a7931b21ff56a26d1ec3fee38e9826e0e4a534cf2155badf3948e315cc53a", "ca3474d11e7ec09a": "5a73cbff1cec41625291af76adfe02637d381ad49eb9ed39fdebc3f989629e96d0b2e865488f0ef8ebf47c26e7f44a8f06c4d9617e561ace49ccdb4b7df497c6", "cb29dfb80d80dbea": "8a237240685799062706fdcca35afe1d769cb7831afbdca808ab346f1bd6cce457278bf761a635b7c6fc6a3d894c56b94788a95307181f3f8712c7dd7c231a24", "eb8323599b4097ca": "dddb8c71b57a58858a8fdc6bcce7721d2b522819933fe10f0b8614040ffc8d9c304b12aaf0f54bb743645a1b3c22ec6404170367387befad811a62a846446b7b", "feef634f4920177e": "38b8a936dfb02ead9739c296efe37fcd3e9e0be42b74311bffb63c5ff39551382e81ac62bc895724f0e34415769a4b586dc96701e2144b1c65ac96ef78652fa4"};
+function $(i){return document.getElementById(i)}
+function txt(e,s){e.innerHTML='';e.appendChild(document.createTextNode(s))}
+function sha(s){
+  var K=[],H=[],n=2,c=0,i,j,p,w,W=[],M=[],a,t1,t2,out=[];
+  function fr(x){return ((x-Math.floor(x))*4294967296)|0}
+  function rr(x,b){return (x>>>b)|(x<<(32-b))}
+  while(c<64){p=true;for(i=2;i*i<=n;i++)if(n%i===0){p=false;break}
+    if(p){if(c<8)H[c]=fr(Math.pow(n,1/2));K[c]=fr(Math.pow(n,1/3));c++}n++}
+  for(i=0;i<16;i++)M[i]=0;
+  for(i=0;i<s.length;i++)M[i>>2]|=s.charCodeAt(i)<<(24-(i%4)*8);
+  M[s.length>>2]|=128<<(24-(s.length%4)*8);M[15]=s.length*8;
+  a=H.slice(0);
+  for(i=0;i<64;i++){
+    if(i<16)W[i]=M[i];else{w=W[i-15];p=W[i-2];
+      W[i]=(W[i-16]+(rr(w,7)^rr(w,18)^(w>>>3))+W[i-7]+(rr(p,17)^rr(p,19)^(p>>>10)))|0}
+    t1=(a[7]+(rr(a[4],6)^rr(a[4],11)^rr(a[4],25))+((a[4]&a[5])^(~a[4]&a[6]))+K[i]+W[i])|0;
+    t2=((rr(a[0],2)^rr(a[0],13)^rr(a[0],22))+((a[0]&a[1])^(a[0]&a[2])^(a[1]&a[2])))|0;
+    a=[(t1+t2)|0,a[0],a[1],a[2],(a[3]+t1)|0,a[4],a[5],a[6]];
+  }
+  for(i=0;i<8;i++){w=(H[i]+a[i])|0;for(j=24;j>=0;j-=8)out.push((w>>>j)&255)}
+  return out;
+}
+function hex(b){var s='',i;for(i=0;i<b.length;i++)s+=(b[i]<16?'0':'')+b[i].toString(16);return s}
+var quien='';
+function abrir(){
+  $('res').style.display='none';$('ini').style.display='block';$('ver').style.display='none';txt($('quien'),'');
+  var k=(location.hash||'').toLowerCase().replace(/[^a-z0-9]/g,''),d=k.length===12?D[hex(sha('id'+k)).slice(0,16)]:null,i,s='',f,q;
+  if(!d){txt($('hola'),'Este enlace está incompleto. Abre el que te mandó Pablo por WhatsApp, entero.');return}
+  f=sha('a'+k).concat(sha('b'+k));
+  for(i=0;i<64;i++)s+=String.fromCharCode(parseInt(d.substr(i*2,2),16)^f[i]);
+  q=decodeURIComponent(escape(s)).replace(/\s+$/,'').split('|');quien=q[1];
+  txt($('hola'),'Hola, '+q[0]+'. Pulsa el botón cuando no mire nadie.');$('ver').style.display='block';
+}
+$('ver').onclick=function(){txt($('quien'),quien);$('ini').style.display='none';$('res').style.display='block'};
+$('ocultar').onclick=abrir;
+window.onhashchange=abrir;
+abrir();
+})();
+</script></body></html>
